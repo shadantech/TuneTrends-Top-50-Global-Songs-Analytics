@@ -28,22 +28,22 @@ Delivered a professional, fully interactive dashboard showcasing global music pa
 ### 1️⃣ Home Page
 Acts as the landing page with Spotify branding, providing the primary navigation for the analysis sections.
 
-![Home Page](Home.png)
+![Home Page](Dashboards\Home.png)
 
 ### 2️⃣ Overview Page
 Presents the high-level executive summary, key performance indicators (KPIs), and macro popularity trends (e.g., monthly, yearly).
 
-![Overview Page](Overviews.png)
+![Overview Page](Dashboards\Overviews.png)
 
 ### 3️⃣ Artists Page
 Focuses on comparative analysis, ranking artists by total popularity, hit songs, and their corresponding track metrics.
  
-![Artists Page](Artists.png)
+![Artists Page](Dashboards\Artists.png)
 
 ### 4️⃣ Songs Page
 Provides granular, track-level insights, ranking songs and comparing artists based on detailed popularity and position data.
  
-![Songs Page](Songs.png)
+![Songs Page](Dashboards\Songs.png)
 
 ---
 
