@@ -33,17 +33,17 @@ Acts as the landing page with Spotify branding, providing the primary navigation
 ### 2️⃣ Overview Page
 Presents the high-level executive summary, key performance indicators (KPIs), and macro popularity trends (e.g., monthly, yearly).
 
-![Overview Page](Dashboards\Overviews.png)
+![Overview Page](https://github.com/shadantech/TuneTrends-Top-50-Global-Songs-Analytics/blob/85dbb73548bbf4444545c229c24c578ac68f68d2/Dashboards/Overviews.png)
 
 ### 3️⃣ Artists Page
 Focuses on comparative analysis, ranking artists by total popularity, hit songs, and their corresponding track metrics.
  
-![Artists Page](Dashboards\Artists.png)
+![Artists Page](https://github.com/shadantech/TuneTrends-Top-50-Global-Songs-Analytics/blob/85dbb73548bbf4444545c229c24c578ac68f68d2/Dashboards/Artists.png)
 
 ### 4️⃣ Songs Page
 Provides granular, track-level insights, ranking songs and comparing artists based on detailed popularity and position data.
  
-![Songs Page](Dashboards\Songs.png)
+![Songs Page](https://github.com/shadantech/TuneTrends-Top-50-Global-Songs-Analytics/blob/85dbb73548bbf4444545c229c24c578ac68f68d2/Dashboards/Songs.png)
 
 ---
 
