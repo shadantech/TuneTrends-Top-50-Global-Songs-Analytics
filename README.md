@@ -28,7 +28,7 @@ Delivered a professional, fully interactive dashboard showcasing global music pa
 ### 1️⃣ Home Page
 Acts as the landing page with Spotify branding, providing the primary navigation for the analysis sections.
 
-![Home Page](Dashboards\Home.png)
+![Home Page](C:\Users\hp\Downloads\TuneTrends Top 50 Global Songs Analytics\Dashboards\Home.png)
 
 ### 2️⃣ Overview Page
 Presents the high-level executive summary, key performance indicators (KPIs), and macro popularity trends (e.g., monthly, yearly).
